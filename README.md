@@ -1,17 +1,44 @@
-## hi! 
+## Latifa AlKhalifa
 
-<!--
-**latifaalk7/latifaalk7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+hi! im latifa, a data science & business analytics student with a background in machine learning and data wrangling. 
+recently, i built a ML algorithm to detect fraudulent credit card transactions and conducted performance and risk analysis on different investor profiles. 
 
+- interested in financial analysis and risk management
+- focused on machine learning and data wrangling
+- projects span from detection algorithms to portfolio analysis
+- reach me on [linkedin](https://www.linkedin.com/in/latifa-alkhalifa-ba92ab32a/)!
 
-Here are some ideas to get you started:
+through documented evaluation, i aim to communicate complex code to non-technical audiences as shown in my projects below:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>projects 🔭</h2>
+
+<table>
+  <tr>
+    <th width="21%">Project</th>
+    <th>What it does</th>
+    <th width="32%">Performance Metrics</th>
+    <th>Python Languages and APIs</th>
+  </tr>
+
+  <tr>
+    <td><a href="https://github.com/latifaalk7/Credit-Card-Fraud-Detection"> Credit Card Fraud Detection Algorithm</a> 💳</td>
+    <td>Developed and evaluated Logistic Regression and Random Forest models on 284,807 transactions to detect fraudulent credit card transactions.</td>
+    <td>
+      <b>Precision Score:</b> 97.9%<br>
+      <b>Recall Score:</b> 90.2%<br>
+      <b>F1 Score:</b> 93.9%
+    </td>
+    <td>NumPy, Pandas, Matplotlib, Scikit-learn</td>
+  </tr>
+
+  <tr>
+    <td><a href="https://github.com/latifaalk7/Portfolio-Risk-Performance-Analysis-for-Different-Investors"> Performance and Risk Analysis for Different Investors</a> 📊</td>
+    <td>Evaluated conservative, balanced and growth portfolios through metrics like cumulative returns, volatility and maximum drawdown.</td>
+    <td>
+      <b>Highest Annual Return:</b> Growth (0.439)<br>
+      <b>Lowest Volatility:</b> Conservative (0.172)<br>
+      <b>Highest Sharpe Ratio:</b> Growth (1.25)
+    </td>
+    <td>NumPy, Pandas, Matplotlib, yfinance, pyfolio</td>
+  </tr>
+</table>
