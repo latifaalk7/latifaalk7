@@ -4,7 +4,7 @@ hi! im latifa, a data science & business analytics student with a background in 
 recently, i built a ML algorithm to detect fraudulent credit card transactions and conducted performance and risk analysis on different investor profiles. 
 
 - interested in financial analysis and risk management
-- focused on machine learning and data analysis and AI systems
+- focused on machine learning, data analysis and AI systems
 - projects span from detection algorithms to portfolio analysis
 - reach me on [linkedin](https://www.linkedin.com/in/latifa-alkhalifa-ba92ab32a/)!
 
