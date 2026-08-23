@@ -1,6 +1,6 @@
 ## Latifa AlKhalifa
 
-hi! im latifa, a data science & business analytics student with a background in machine learning and data wrangling. 
+hi! im latifa, a data science & business analytics student with a background in machine learning and data analysis. 
 recently, i built a ML algorithm to detect fraudulent credit card transactions and conducted performance and risk analysis on different investor profiles. 
 
 - interested in financial analysis and risk management
