@@ -1,11 +1,11 @@
 ## Latifa AlKhalifa
 
 hi! im latifa, a data science & business analytics student with a background in machine learning and AI strategy. 
-recently, i built a ML algorithm to detect fraudulent credit card transactions and conducted performance and risk analysis on different investor profiles. 
+recently, i built an MRI tumor detection algorithm algorithm and conducted computational drug analysis on 8 different molecules to evaluate the use of molecular information to help explain biological activity.
 
 - focused on machine learning, data analysis and AI systems
 - interested in financial analysis and risk management
-- projects span from detection algorithms to portfolio analysis
+- projects span from detection algorithms for healthcare to financial portfolio analysis
 - reach me on [linkedin](https://www.linkedin.com/in/latifa-alkhalifa-ba92ab32a/)!
 
 through documented evaluation, i aim to communicate complex code to non-technical audiences as shown in my projects below:
