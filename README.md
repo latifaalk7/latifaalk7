@@ -16,7 +16,7 @@ through documented evaluation, i aim to communicate complex code to non-technica
   <tr>
     <th width="21%">Project</th>
     <th>What it does</th>
-    <th width="32%">Performance Metrics</th>
+    <th width="32%">Performance Metrics / Results</th>
     <th>Python Languages and APIs</th>
   </tr>
 
