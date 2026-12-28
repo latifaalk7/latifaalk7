@@ -28,7 +28,7 @@ through documented evaluation, i aim to communicate complex code to non-technica
       <b>Recall Score:</b> 90.2%<br>
       <b>F1 Score:</b> 93.9%
     </td>
-    <td>NumPy, Pandas, Matplotlib, Scikit-learn</td>
+    <td>NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn</td>
   </tr>
 
   <tr>
@@ -52,16 +52,17 @@ through documented evaluation, i aim to communicate complex code to non-technica
       <b>Average F1 Score:</b> 91.8%<br>
       <b>Average AUC Score:</b> 98%
     </td>
-    <td>Tenserflow, VGG16, Seaborn, PIL</td>
+    <td>NumPy, Pandas, TensorFlow / Keras, VGG16, Matplotlib, Seaborn, Scikit-learn, PIL
+    </td>
   </tr>
 
  <tr>
     <td><a href="https://github.com/latifaalk7/Computational_Drug_Discovery"> Computational Drug Discovery Analysis </a> </td>
-    <td>This project explores how much we can learn about a drug from its molecular structure, analysing EGFR inhibitor data from ChEMBL to explore whether molecular information can help explain biological activity.</td>
+    <td>This project explores how much we can learn about a drug from its molecular structure, analysing data from ChEMBL to explore whether molecular information can help explain biological activity.</td>
     <td>
       <b>The results show that molecular structure provides useful information, but it cannot fully explain how strongly a drug acts on a biological target.
     </td>
-    <td>Python, RDKit, Pandas, NumPy, Matplotlib, Seaborn, ChEMBL, Jupyter Notebook</td>
+    <td>NumPy, Pandas, RDKit, Matplotlib, Seaborn, ChEMBL, Jupyter Notebook</td>
   </tr>
   
 </table>
