@@ -43,14 +43,14 @@ through documented evaluation, i aim to communicate complex code to non-technica
   </tr>
 
    <tr>
-    <td><a href="[https://github.com/latifaalk7/MRI_Tumor_Detection_System]"> MRI Tumor Detection System </a> 🧠</td>
+    <td><a href="https://github.com/latifaalk7/MRI_Tumor_Detection_System"> MRI Tumor Detection System </a> 🧠</td>
     <td>EA deep learning image classification system that uses transfer learning with VGG16 to classify brain MRI scans into four tumor-related classes: pituitary, notumor, glioma and meningioma.</td>
     <td>
       <b>Overall Model Accuracy:</b> 91.8%<br>
       <b>Average Precision:</b> 92.6%<br>
       <b>Average Recall</b> 91.9%
     </td>
-    <td>NumPy, Pandas, Matplotlib, yfinance, pyfolio</td>
+    <td>Tenserflow, VGG16, Seaborn, PIL</td>
   </tr>
 </table>
 
