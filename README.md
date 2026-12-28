@@ -1,7 +1,7 @@
 ## Latifa AlKhalifa
 
 hi! im latifa, a data science & business analytics student with a background in machine learning and AI strategy. 
-recently, i built an MRI tumor detection algorithm and conducted computational drug analysis on 8 different molecules to evaluate the use of molecular information to help explain biological activity.
+recently, i built an MRI tumor detection algorithm and conducted computational drug analysis to evaluate the use of molecular information to help explain biological activity.
 
 - focused on machine learning, data analysis and AI systems
 - interested in financial analysis and risk management
