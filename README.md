@@ -48,7 +48,7 @@ through documented evaluation, i aim to communicate complex code to non-technica
     <td>
       <b>Overall Model Accuracy:</b> 91.8%<br>
       <b>Average Precision:</b> 92.6%<br>
-      <b>Average Recall</b> 91.9%
+      <b>Average Recall:</b> 91.9%
     </td>
     <td>Tenserflow, VGG16, Seaborn, PIL</td>
   </tr>
