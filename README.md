@@ -54,5 +54,15 @@ through documented evaluation, i aim to communicate complex code to non-technica
     </td>
     <td>Tenserflow, VGG16, Seaborn, PIL</td>
   </tr>
+
+ <tr>
+    <td><a href="https://github.com/latifaalk7/Computational_Drug_Discovery"> Computational Drug Discovery Analysis </a> </td>
+    <td>This project explores how much we can learn about a drug from its molecular structure, analysing EGFR inhibitor data from ChEMBL to explore whether molecular information can help explain biological activity.</td>
+    <td>
+      <b>The results show that molecular structure provides useful information, but it cannot fully explain how strongly a drug acts on a biological target.
+    </td>
+    <td>Python, RDKit, Pandas, NumPy, Matplotlib, Seaborn, ChEMBL, Jupyter Notebook</td>
+  </tr>
+  
 </table>
 
